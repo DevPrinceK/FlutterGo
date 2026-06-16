@@ -1,0 +1,49 @@
+version: 2
+updates:
+  - package-ecosystem: pub
+    directory: /packages/fluttergo_cli
+    schedule:
+      interval: weekly
+    labels:
+      - dependencies
+      - cli
+
+  - package-ecosystem: pub
+    directory: /packages/fluttergo_protocol
+    schedule:
+      interval: weekly
+    labels:
+      - dependencies
+      - protocol
+
+  - package-ecosystem: pub
+    directory: /packages/fluttergo_runtime
+    schedule:
+      interval: weekly
+    labels:
+      - dependencies
+      - runtime
+
+  - package-ecosystem: pub
+    directory: /apps/fluttergo_mobile
+    schedule:
+      interval: weekly
+    labels:
+      - dependencies
+      - mobile-host
+
+  - package-ecosystem: pub
+    directory: /examples/counter_app
+    schedule:
+      interval: weekly
+    labels:
+      - dependencies
+      - example
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    labels:
+      - dependencies
+      - ci

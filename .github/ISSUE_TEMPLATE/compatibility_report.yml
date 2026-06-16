@@ -1,0 +1,50 @@
+name: Compatibility report
+description: Report whether FlutterGo works on a device, API level, or project shape.
+title: "[Compat]: "
+labels: ["compatibility", "needs-triage"]
+body:
+  - type: input
+    id: device
+    attributes:
+      label: Device or emulator
+      placeholder: Pixel 7 Pro emulator
+    validations:
+      required: true
+  - type: input
+    id: android_api
+    attributes:
+      label: Android version/API level
+      placeholder: Android 12 / API 31
+    validations:
+      required: true
+  - type: input
+    id: flutter
+    attributes:
+      label: Flutter version
+      placeholder: 3.38.7 stable
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      options:
+        - Works end-to-end
+        - Connects but runtime fails
+        - Runtime loads but reload fails
+        - Host install fails
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: project
+    attributes:
+      label: Project shape
+      description: Dart-only, native plugins, assets, custom channels, or anything unusual.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Logs, screenshots, or the final output from `tool/e2e_android.ps1`.

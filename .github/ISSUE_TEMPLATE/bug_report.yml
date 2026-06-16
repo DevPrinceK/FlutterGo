@@ -1,0 +1,60 @@
+name: Bug report
+description: Report a reproducible FlutterGo problem.
+title: "[Bug]: "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this for behavior that is broken or surprising in the current Android alpha.
+  - type: input
+    id: fluttergo_version
+    attributes:
+      label: FlutterGo version
+      description: Use v0.1.0 unless you are testing a branch.
+      placeholder: v0.1.0
+    validations:
+      required: true
+  - type: input
+    id: flutter_version
+    attributes:
+      label: Flutter version
+      placeholder: 3.38.7 stable
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Android device
+      placeholder: Pixel 7 emulator, API 31
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include commands and app actions.
+      placeholder: |
+        1. Run `fluttergo start`
+        2. Scan the QR code
+        3. Edit `lib/main.dart`
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Include logs, screenshots, or E2E output when possible.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional context
+      description: Mention native plugins, custom platform channels, network setup, or engine mismatch.

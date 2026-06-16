@@ -1,0 +1,38 @@
+name: Feature request
+description: Propose a scoped FlutterGo improvement.
+title: "[Feature]: "
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What developer pain should this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Describe the smallest useful version of the feature.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Android runtime
+        - CLI/server
+        - Protocol
+        - Mobile host UI
+        - Development clients
+        - Documentation
+        - CI/E2E
+    validations:
+      required: true
+  - type: textarea
+    id: tradeoffs
+    attributes:
+      label: Tradeoffs
+      description: Mention security, compatibility, performance, or maintenance concerns.
