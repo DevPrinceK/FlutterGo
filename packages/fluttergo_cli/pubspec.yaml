@@ -13,7 +13,7 @@ dependencies:
   fluttergo_protocol:
     path: ../fluttergo_protocol
   path: ^1.9.0
-  qr: ^3.0.2
+  qr: ^4.0.0
   shelf: ^1.4.2
   shelf_web_socket: ^3.0.0
   uuid: ^4.5.3
