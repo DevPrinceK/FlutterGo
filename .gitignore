@@ -1,0 +1,26 @@
+# Dart and Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+coverage/
+
+# Android
+.gradle/
+local.properties
+**/android/key.properties
+*.jks
+
+# IDE and OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# FlutterGo generated runtimes
+**/.dart_tool/fluttergo/
+
+# Local verification artifacts
+artifacts/
