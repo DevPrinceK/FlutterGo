@@ -1,0 +1,35 @@
+<svg width="960" height="260" viewBox="0 0 960 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">FlutterGo logo</title>
+  <desc id="desc">A folded blue motion mark with a violet play shape and the FlutterGo wordmark.</desc>
+  <defs>
+    <linearGradient id="markA" x1="70" y1="24" x2="234" y2="224" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#67E8F9"/>
+      <stop offset="0.48" stop-color="#20A7F3"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="markB" x1="139" y1="82" x2="257" y2="195" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7DD3FC"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="go" x1="595" y1="86" x2="771" y2="171" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="260" rx="40" fill="#07111F"/>
+  <g transform="translate(44 28)">
+    <path d="M111.8 16.6C117.5 11.4 125 8.5 132.7 8.5H231.9C244.8 8.5 250.9 24.4 241.4 33.1L101.5 160.6C95.8 165.8 88.4 168.7 80.7 168.7H37.9C25 168.7 18.8 152.7 28.4 144L111.8 16.6Z" fill="url(#markA)"/>
+    <path d="M30.5 57.2C21.1 48.6 27.2 33 39.9 33H87.2C94.6 33 101.8 35.7 107.4 40.6L203.1 124.6C212.9 133.2 206.8 149.4 193.8 149.4H145.9C138.5 149.4 131.3 146.7 125.7 141.8L30.5 57.2Z" fill="#0F66D8" opacity="0.88"/>
+    <path d="M80.8 89.9C88.5 89.9 96 92.8 101.7 98L241.4 225.3C250.9 234.1 244.8 250 231.9 250H132.7C125 250 117.5 247.1 111.8 241.9L28.4 114.6C18.8 105.8 25 89.9 37.9 89.9H80.8Z" fill="url(#markA)"/>
+    <path d="M180.7 80.4C177 77.4 171.5 80 171.5 84.8V174.9C171.5 179.7 177 182.3 180.7 179.3L235.2 134.3C238 132 238 127.7 235.2 125.4L180.7 80.4Z" fill="url(#markB)"/>
+    <path d="M135.9 110.4L111 143.4H143.4L130.4 180.1L178.5 126.5H145.3L158 110.4H135.9Z" fill="#A7F3D0"/>
+    <path d="M3 72H51" stroke="#67E8F9" stroke-width="12" stroke-linecap="round"/>
+    <path d="M3 122H39" stroke="#38BDF8" stroke-width="12" stroke-linecap="round"/>
+    <path d="M3 172H51" stroke="#8B5CF6" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <g fill="#F8FAFC">
+    <text x="330" y="152" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="82" font-weight="750" letter-spacing="-3">Flutter</text>
+    <text x="595" y="152" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="82" font-weight="800" letter-spacing="-3" fill="url(#go)">Go</text>
+    <text x="335" y="193" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" font-weight="500" fill="#94A3B8">Android public alpha - v0.1.0</text>
+  </g>
+</svg>
