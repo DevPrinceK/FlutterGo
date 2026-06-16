@@ -24,3 +24,6 @@ Thumbs.db
 
 # Local verification artifacts
 artifacts/
+docs/demo.md
+docs/distribution-security.md
+docs/ios-strategy.md
