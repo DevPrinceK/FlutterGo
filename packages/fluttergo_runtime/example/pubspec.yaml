@@ -1,0 +1,23 @@
+name: fluttergo_runtime_example
+description: Local smoke-test app for the FlutterGo runtime plugin.
+publish_to: none
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  cupertino_icons: ^1.0.8
+  flutter:
+    sdk: flutter
+  fluttergo_runtime:
+    path: ../
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
