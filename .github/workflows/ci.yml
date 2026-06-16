@@ -1,0 +1,52 @@
+name: FlutterGo CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.38.7
+          channel: stable
+          cache: true
+
+      - name: Protocol
+        working-directory: packages/fluttergo_protocol
+        run: |
+          dart pub get
+          dart analyze
+          dart test
+
+      - name: CLI
+        working-directory: packages/fluttergo_cli
+        run: |
+          dart pub get
+          dart analyze
+          dart test
+
+      - name: Runtime plugin
+        working-directory: packages/fluttergo_runtime
+        run: |
+          flutter pub get
+          flutter analyze
+          flutter test
+
+      - name: Mobile host
+        working-directory: apps/fluttergo_mobile
+        run: |
+          flutter pub get
+          flutter analyze
+          flutter test
+
+      - name: Counter example
+        working-directory: examples/counter_app
+        run: |
+          flutter pub get
+          flutter analyze
+          flutter test
