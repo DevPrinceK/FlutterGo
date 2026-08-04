@@ -11,7 +11,7 @@ dependencies:
   crypto: ^3.0.7
   flutter:
     sdk: flutter
-  flutter_riverpod: ^3.3.2
+  flutter_riverpod: ^3.4.2
   fluttergo_protocol:
     path: ../../packages/fluttergo_protocol
   fluttergo_runtime:
